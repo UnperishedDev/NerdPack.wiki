@@ -18,7 +18,15 @@ Once inside ATLauncher, click the "accounts" tab, then "Login with Microsoft." F
 
 Once you have everything set up, click the "Packs" button on the ATLauncher sidebar. Notice the search bar at the top of the packs screen. Search "NerdPack" in the search bar. If you typed it correctly, you should see NerdPack listed in your search. Click "Create Instance." Select the version of NerdPack you would like to play (latest version is recommended) ATLauncher will begin automatically downloading files from Modrinth and setting up your instance. When ATLauncher has finished, navigate to the "Instances" panel on the sidebar. NerdPack should be listed there.
 
-### 1.4 Playing NerdPack
+### 1.4 - Installing Additional Dependencies
+
+Once NerdPack is listed under the "instances" tab of ATLauncher, you can click the "open folder" button to bring up the NerdPack instance folder. Leave this window open for later.
+
+Follow [this link](https://moddermore.net/list/K2w5_HB5xRpP) to access the rest of the modpack. You will see a lot of mods listed here. Click "Export as...," then "Zip archive." Wait a minute or two for the mods to be downloaded. When the download has finished, open File Explorer and navigate to your downloads folder. There should be a new .zip file. Unpack the .zip in your downloads folder and a new folder should appear. Open the new folder, then select all of its contents. Use Ctrl + X to cut the mods from the folder.
+
+Open the other File Explorer window with the NerdPack instance folder. Double click the "mods" folder and use Ctrl + V to paste all of the mods.
+
+### 1.5 - Playing NerdPack
 
 Finally, when you have finished setting everything up, click the "Play" button under the NerdPack instance. It may take a minute or two to generate files and initialize mods on the first startup, depending on your allocated RAM (you can change this via the "settings" button under the NerdPack instance) and PC hardware, so be patient! Once NerdPack has finished loading, you will be brought to the main menu. You are now ready to start your adventures with NerdPack!
 
